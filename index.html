@@ -13,7 +13,7 @@ canvas{display:block;width:100%;height:100%;touch-action:none;cursor:pointer}
 #hud{position:fixed;top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;font-size:22px;font-weight:bold;pointer-events:none;text-shadow:0 2px 4px #000}
 #hud span{min-width:90px}#time{text-align:center}
 #right{min-width:90px;text-align:right}
-#menu{visibility:hidden;pointer-events:auto;margin:0;font-size:18px;padding:10px 14px}
+#menu{visibility:hidden;pointer-events:auto;margin:0;font-size:24px;line-height:1;width:46px;height:46px;padding:0}
 #screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(10,20,35,.55);overflow:hidden}
 .box{background:#1d3348;border:3px solid #ffd54a;border-radius:22px;padding:14px 18px;text-align:center;width:300px;flex:none}
 h1{margin:0 0 6px;font-size:30px;color:#ffd54a}
@@ -31,7 +31,7 @@ button.small{background:#d6e2ee;font-size:15px;padding:8px 12px}
 </head>
 <body>
 <canvas id="c"></canvas>
-<div id="hud"><span id="score"></span><span id="time"></span><div id="right"><button id="menu" aria-label="Menu">☰ Menu</button></div></div>
+<div id="hud"><span id="score"></span><span id="time"></span><div id="right"><button id="menu" aria-label="Menu">☰</button></div></div>
 <div id="screen"><div class="box" id="box">
 <div id="main"><h1 id="title"></h1><p id="text"></p>
 <button id="resume"></button>
@@ -43,7 +43,7 @@ button.small{background:#d6e2ee;font-size:15px;padding:8px 12px}
 <div id="tabs"></div><div id="items"></div><button class="small" id="reset"></button> <button id="back"></button></div>
 </div></div>
 <script>
-const VERSION=4;
+const VERSION=5;
 const T={
 nl:{title:"City Beaver",intro:"Je loopt vanzelf door de stad. Tik op een bever of zijn staart. Laat de katten met rust.",resume:"▶ Verder spelen",pause:"Pauze",again:"Of begin opnieuw:",lv:["Rustig","Snel","Supersnel"],end:"Goed gezocht!",res:(s,n,b)=>`<b>${n}</b> bevers gevonden<br><b>${s}</b> punten · beste: <b>${b}</b>`,lang:"English",on:"🔊 Geluid aan",off:"🔇 Geluid uit",open:"🎨 Mijn bever",shop:"Mijn bever",wallet:"Te besteden",back:"◀ Terug",reset:"↺ Reset",worn:"✔ aan",update:"⬇ Nieuwe versie laden"},
 en:{title:"City Beaver",intro:"You walk through the city automatically. Tap a beaver or its tail. Leave the cats alone.",resume:"▶ Keep playing",pause:"Paused",again:"Or start again:",lv:["Easy","Fast","Super fast"],end:"Great searching!",res:(s,n,b)=>`<b>${n}</b> beavers found<br><b>${s}</b> points · best: <b>${b}</b>`,lang:"Nederlands",on:"🔊 Sound on",off:"🔇 Sound off",open:"🎨 My beaver",shop:"My beaver",wallet:"To spend",back:"◀ Back",reset:"↺ Reset",worn:"✔ on",update:"⬇ Load new version"}};
